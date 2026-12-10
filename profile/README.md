@@ -1,48 +1,53 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Enlight-Graphics/.github/main/profile/assets/logo.png" width="128" alt="Enlight Graphics">
+<img src="https://raw.githubusercontent.com/Enlight-Graphics/.github/main/profile/assets/logo.png" width="120" alt="Enlight Graphics">
 
 <h1>Enlight Graphics</h1>
 
-<p>Independent game graphics development</p>
+<p>Modern graphics for the original GTA: San Andreas.</p>
 
-<a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Website-enlight.graphics-168B78?style=flat&logo=googlechrome&logoColor=white" alt="Website"></a>
-<a href="https://discord.gg/BjYYfeYXV"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white" alt="Discord"></a>
-<a href="https://t.me/enlightgraphics"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat&logo=telegram&logoColor=white" alt="Telegram"></a>
-<a href="https://vk.ru/enlightgraphics"><img src="https://img.shields.io/badge/VK-0077FF?style=flat&logo=vk&logoColor=white" alt="VK"></a>
+<a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Website-168B78?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
+<a href="https://discord.gg/BjYYfeYXV"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a>
+<a href="https://t.me/enlightgraphics"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
+<a href="https://vk.ru/enlightgraphics"><img src="https://img.shields.io/badge/VK-0077FF?style=flat-square&logo=vk&logoColor=white" alt="VK"></a>
 
 <p><b>English</b> · <a href="https://github.com/Enlight-Graphics/.github/blob/main/profile/README.ru.md">Русский</a></p>
 
 </div>
 
-## About us
+## Welcome to Enlight Graphics
 
-Enlight Graphics develops graphics modifications for classic games. Our current work focuses on Grand Theft Auto: San Andreas and the integration of modern GPU technologies into its original game world. We aim to preserve the game's identity while giving players control over visual quality and performance.
+We love San Andreas, but its original renderer leaves a lot of room for experimentation. With Enlight, we're exploring what the same streets, countryside and familiar locations can look like with a modern graphics pipeline. The idea is to keep the game itself and rethink how its world is rendered.
 
-## Enlight
+## Our project
 
-Enlight replaces the original rendering pipeline of GTA: San Andreas with a modern DirectX 12 renderer. Rather than relying solely on post-processing, it works with game scene data to introduce new lighting, image reconstruction and rendering techniques.
+### [Enlight](https://github.com/Enlight-Graphics/EnlightGraphics)
 
-The project brings together several areas of graphics development:
+Enlight works with the game's scene data rather than just applying filters to the finished image. Its DirectX 12 renderer makes room for techniques such as path tracing, ray-traced ambient occlusion and temporal image reconstruction.
 
-- **DirectX 12 & DXR** — modern rendering and hardware ray tracing.
-- **Path Tracing** — path-traced lighting.
-- **NVIDIA DLSS & AMD FSR** — image reconstruction and frame generation.
-- **Environment** — lighting, reflections, shadows and atmospheric effects.
+We're working on lighting and shadows, reflections, clouds and weather, as well as DLSS, FSR and frame generation. Graphics settings let players choose how far to push the visuals on their own hardware.
 
-<!-- Add an actual Enlight gameplay screenshot here. -->
+<!-- Insert a real gameplay screenshot here when available. -->
 
-**[Project page](https://github.com/Enlight-Graphics/EnlightGraphics)** · [Downloads](https://github.com/Enlight-Graphics/EnlightGraphics/releases) · [Official website](https://enlight.graphics)
+<p align="center"><a href="https://github.com/Enlight-Graphics/EnlightGraphics"><img src="https://img.shields.io/badge/Project-Enlight-315BCB?style=for-the-badge&logo=github&logoColor=white" alt="Enlight"></a> <a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://img.shields.io/badge/Download-Releases-168B78?style=for-the-badge&logo=github&logoColor=white" alt="Download"></a></p>
 
-## Community
+## What we're working with
 
-| Platform | Link |
+| Rendering | Image quality & performance |
 | --- | --- |
-| Official website | [enlight.graphics](https://enlight.graphics) |
-| Discord | [Join the community](https://discord.gg/BjYYfeYXV) |
-| Telegram | [@enlightgraphics](https://t.me/enlightgraphics) |
-| VK | [Enlight Graphics](https://vk.ru/enlightgraphics) |
+| DirectX 12 / DXR | NVIDIA DLSS |
+| Path Tracing | AMD FidelityFX Super Resolution |
+| Ray-traced ambient occlusion | Frame Generation |
+| Lighting and atmospheric effects | Temporal anti-aliasing |
+
+## Find us
+
+Want to follow development, share screenshots or talk about the mod? Come join us.
+
+- **[enlight.graphics](https://enlight.graphics)** — official website
+- **[Discord](https://discord.gg/BjYYfeYXV)** — discussion and feedback
+- **[Telegram](https://t.me/enlightgraphics)** · **[VK](https://vk.ru/enlightgraphics)** — news and development updates
 
 ---
 
-<sub>Enlight is an independent modification and is not affiliated with Rockstar Games or Take-Two Interactive.</sub>
+<sub>An independent fan project. Not affiliated with Rockstar Games or Take-Two Interactive.</sub>
