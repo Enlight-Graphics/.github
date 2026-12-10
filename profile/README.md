@@ -1,19 +1,65 @@
 <div align="center">
 
-<img src="./assets/logo.png" alt="Enlight Graphics" width="120">
+<a href="https://enlight.graphics"><img src="https://raw.githubusercontent.com/Enlight-Graphics/.github/main/profile/assets/header.svg" width="100%" alt="Enlight Graphics"></a>
 
-# Enlight Graphics
+<br><br>
 
-**Переосмысляем графику GTA: San Andreas.**
+<a href="https://enlight.graphics"><img src="https://raw.githubusercontent.com/Enlight-Graphics/.github/main/profile/assets/links/website.svg" height="42" alt="Website"></a>
+<a href="https://discord.gg/BjYYfeYXV"><img src="https://raw.githubusercontent.com/Enlight-Graphics/.github/main/profile/assets/links/discord.svg" height="42" alt="Discord"></a>
+<a href="https://t.me/enlightgraphics"><img src="https://raw.githubusercontent.com/Enlight-Graphics/.github/main/profile/assets/links/telegram.svg" height="42" alt="Telegram"></a>
+<a href="https://vk.ru/enlightgraphics"><img src="https://raw.githubusercontent.com/Enlight-Graphics/.github/main/profile/assets/links/vk.svg" height="42" alt="VK"></a>
 
-Enlight Graphics — проект, направленный на улучшение визуальной составляющей GTA: San Andreas. Современная графика, гибкая настройка и удобный лаунчер.
+<br><br>
+
+**English** · [Русский](https://github.com/Enlight-Graphics/.github/blob/main/profile/README.ru.md)
+
+</div>
+
+## About
+
+Enlight Graphics is an independent team working on graphics modifications and real-time rendering. Our focus is bringing modern rendering techniques to classic games while preserving their visual identity.
+
+## Enlight
+
+<table>
+<tr>
+<td width="112" align="center"><img src="https://raw.githubusercontent.com/Enlight-Graphics/.github/main/profile/assets/logo.png" width="90" alt="Enlight"></td>
+<td>
+
+<strong>Grand Theft Auto: San Andreas</strong><br><br>
+Enlight is a graphics modification for the original GTA: San Andreas, built around a DirectX 12 renderer with hardware-accelerated ray tracing, image reconstruction and configurable visual effects.
+
+</td>
+</tr>
+</table>
+
+<!-- Add a real gameplay showcase here: assets/enlight-showcase.webp -->
+
+<div align="center">
+
+<a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://raw.githubusercontent.com/Enlight-Graphics/.github/main/profile/assets/links/download.svg" height="42" alt="Download Enlight"></a>
+<a href="https://github.com/Enlight-Graphics/EnlightGraphics"><img src="https://raw.githubusercontent.com/Enlight-Graphics/.github/main/profile/assets/links/project.svg" height="42" alt="Explore project"></a>
+
+</div>
+
+## Rendering technologies
+
+| Technology | Description |
+| :--- | :--- |
+| **DirectX 12 / DXR** | Modern rendering pipeline and hardware-accelerated ray tracing. |
+| **Path Tracing** | Path-traced scene lighting. |
+| **NVIDIA DLSS / AMD FSR** | Image reconstruction and upscaling. |
+| **Frame Generation** | NVIDIA and AMD frame generation. |
+| **Environment** | Lighting, reflections, shadows, clouds and atmospheric effects. |
+
+<sub>Feature availability depends on the build and hardware.</sub>
+
+## Community
+
+Follow development, discover new releases and share feedback through our official channels.
+
+[enlight.graphics](https://enlight.graphics) · [Discord](https://discord.gg/BjYYfeYXV) · [Telegram](https://t.me/enlightgraphics) · [VK](https://vk.ru/enlightgraphics)
 
 ---
 
-[![Сайт](https://img.shields.io/badge/Сайт-18181B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://enlight-graphics-site.website.yandexcloud.net)
-[![Telegram](https://img.shields.io/badge/Telegram-24A1DE?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/enlightgraphics)
-[![ВКонтакте](https://img.shields.io/badge/ВКонтакте-0077FF?style=for-the-badge&logo=vk&logoColor=white)](https://vk.ru/enlightgraphics)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/BjYYfeYXV)
-[![Boosty](https://img.shields.io/badge/Boosty-F15F2C?style=for-the-badge&logo=boosty&logoColor=white)](YOUR_BOOSTY)
-
-</div>
+<div align="center"><sub>Enlight Graphics · Independent graphics development</sub></div>
