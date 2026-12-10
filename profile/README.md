@@ -6,7 +6,7 @@
 
 <p>Game graphics development</p>
 
-<a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Website-168B78?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
+<a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Website-25C5CF?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
 <a href="https://discord.gg/BjYYfeYXV"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a>
 <a href="https://t.me/enlightgraphics"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
 <a href="https://vk.ru/enlightgraphics"><img src="https://img.shields.io/badge/VK-0077FF?style=flat-square&logo=vk&logoColor=white" alt="VK"></a>
@@ -25,15 +25,22 @@ The project brings modern graphics technologies to San Andreas, including Ray Tr
 
 <!-- Add actual gameplay screenshot here. -->
 
-[![Download](https://img.shields.io/badge/Download-Enlight-168B78?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Enlight-Graphics/EnlightGraphics/releases)
+[![Download](https://img.shields.io/badge/Download-Enlight-25C5CF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Enlight-Graphics/EnlightGraphics/releases)
 
 [Project overview and features](https://github.com/Enlight-Graphics/EnlightGraphics) · [All releases](https://github.com/Enlight-Graphics/EnlightGraphics/releases)
 
 ## Community
 
-- [enlight.graphics](https://enlight.graphics) — official website
-- [Discord](https://discord.gg/BjYYfeYXV) — discussion and feedback
-- [Telegram](https://t.me/enlightgraphics) · [VK](https://vk.ru/enlightgraphics) — project news
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Website-25C5CF?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a><br><br><a href="https://enlight.graphics"><b>enlight.graphics</b></a><br><sub>Official website</sub></td>
+<td width="50%" valign="top"><a href="https://discord.gg/BjYYfeYXV"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a><br><br><a href="https://discord.gg/BjYYfeYXV"><b>Join Discord</b></a><br><sub>Community & feedback</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://t.me/enlightgraphics"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a><br><br><a href="https://t.me/enlightgraphics"><b>@enlightgraphics</b></a><br><sub>News & updates</sub></td>
+<td width="50%" valign="top"><a href="https://vk.ru/enlightgraphics"><img src="https://img.shields.io/badge/VK-0077FF?style=flat-square&logo=vk&logoColor=white" alt="VK"></a><br><br><a href="https://vk.ru/enlightgraphics"><b>Enlight Graphics</b></a><br><sub>News & community</sub></td>
+</tr>
+</table>
 
 ---
 
