@@ -25,9 +25,12 @@ Enlight привносит в San Andreas новую систему рендер
 
 <!-- Add actual gameplay screenshot here. -->
 
-[![Download](https://img.shields.io/badge/Download-Enlight-25C5CF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Enlight-Graphics/EnlightGraphics/releases)
+<p align="center">
+<a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://img.shields.io/badge/Скачать_на_GitHub-25C5CF?style=for-the-badge&logo=github&logoColor=101820" alt="GitHub Releases"></a>
+<a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Официальный_сайт-25C5CF?style=for-the-badge&logo=googlechrome&logoColor=101820" alt="Official website"></a>
+</p>
 
-[Описание и возможности движка](https://github.com/Enlight-Graphics/EnlightGraphics) · [Все релизы](https://github.com/Enlight-Graphics/EnlightGraphics/releases)
+[Подробнее об Enlight](https://github.com/Enlight-Graphics/EnlightGraphics) · [Все релизы](https://github.com/Enlight-Graphics/EnlightGraphics/releases)
 
 ## Сообщество
 
