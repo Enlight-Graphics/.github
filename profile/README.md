@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Enlight-Graphics/.github/main/profile/assets/logo.png" width="120" alt="Enlight Graphics">
+<img src="https://raw.githubusercontent.com/Enlight-Graphics/.github/main/profile/assets/logo.png" width="88" alt="Enlight Graphics">
 
 <h1>Enlight Graphics</h1>
 
 <p>Game graphics development</p>
 
-<a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Website-149DB5?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
-<a href="https://discord.gg/BjYYfeYXV"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a>
-<a href="https://t.me/enlightgraphics"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
-<a href="https://vk.ru/enlightgraphics"><img src="https://img.shields.io/badge/VK-0077FF?style=flat-square&logo=vk&logoColor=white" alt="VK"></a>
+<a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Website-149DB5?style=flat&logo=googlechrome&logoColor=white" alt="Website"></a>
+<a href="https://discord.gg/BjYYfeYXV"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white" alt="Discord"></a>
+<a href="https://t.me/enlightgraphics"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat&logo=telegram&logoColor=white" alt="Telegram"></a>
+<a href="https://vk.ru/enlightgraphics"><img src="https://img.shields.io/badge/VK-0077FF?style=flat&logo=vk&logoColor=white" alt="VK"></a>
 
 <p><b>English</b> · <a href="https://github.com/Enlight-Graphics/.github/blob/main/profile/README.ru.md">Русский</a></p>
 
@@ -25,25 +25,22 @@ The project brings modern graphics technologies to San Andreas, including Ray Tr
 
 <!-- Add actual gameplay screenshot here. -->
 
-<p align="center">
-<a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><img src="https://img.shields.io/badge/Download_on_GitHub-149DB5?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Releases"></a>
-<a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Official_website-149DB5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official website"></a>
-</p>
+<p align="center"><a href="https://github.com/Enlight-Graphics/EnlightGraphics/releases"><b>Download Enlight</b></a> &nbsp; · &nbsp; <a href="https://enlight.graphics">enlight.graphics</a></p>
 
 [Explore Enlight](https://github.com/Enlight-Graphics/EnlightGraphics) · [All releases](https://github.com/Enlight-Graphics/EnlightGraphics/releases)
 
 ## Community
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="https://enlight.graphics"><img src="https://img.shields.io/badge/Website-149DB5?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a><br><br><a href="https://enlight.graphics"><b>enlight.graphics</b></a><br><sub>Official website</sub></td>
-<td width="50%" valign="top"><a href="https://discord.gg/BjYYfeYXV"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a><br><br><a href="https://discord.gg/BjYYfeYXV"><b>Join Discord</b></a><br><sub>Community & feedback</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://t.me/enlightgraphics"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a><br><br><a href="https://t.me/enlightgraphics"><b>@enlightgraphics</b></a><br><sub>News & updates</sub></td>
-<td width="50%" valign="top"><a href="https://vk.ru/enlightgraphics"><img src="https://img.shields.io/badge/VK-0077FF?style=flat-square&logo=vk&logoColor=white" alt="VK"></a><br><br><a href="https://vk.ru/enlightgraphics"><b>Enlight Graphics</b></a><br><sub>News & community</sub></td>
-</tr>
-</table>
+[enlight.graphics](https://enlight.graphics) · [Discord](https://discord.gg/BjYYfeYXV) · [Telegram](https://t.me/enlightgraphics) · [VK](https://vk.ru/enlightgraphics)
+
+## Team
+
+**[Vaemoon](https://github.com/Vaemoon)** — Development  
+[200084084+Vaemoon@users.noreply.github.com](mailto:200084084+Vaemoon@users.noreply.github.com)
+
+**[HqS2](https://github.com/HqS2)** — Development  
+[alexandr.plex@gmail.com](mailto:alexandr.plex@gmail.com)
+
 
 ---
 
